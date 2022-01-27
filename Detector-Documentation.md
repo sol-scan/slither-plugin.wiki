@@ -4,7 +4,7 @@ List of Plugin detectors
 
 ## ERC20代币转账失败但交易成功
 ### Configuration
-* Check: `abiencoderv2-array`
+* Check: `fake-recharge`
 * Severity: `High`
 * Confidence: `Low`
 
